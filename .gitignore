@@ -1,0 +1,32 @@
+# Python 运行时文件（不要上传 Python 解释器本身）
+python.exe
+pythonw.exe
+python3.dll
+python313.dll
+vcruntime140.dll
+vcruntime140_1.dll
+DLLs/
+Doc/
+include/
+Lib/
+libs/
+Scripts/
+share/
+tcl/
+LICENSE.txt
+NEWS.txt
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+*.egg
+
+# 虚拟环境
+venv/
+.env
+
+# 系统生成文件
+.DS_Store
+Thumbs.db
